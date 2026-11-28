@@ -10,7 +10,7 @@ class Date(Validator):
 
         try:
             date(*[int(p) for p in value.split("-") if p])
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             return self.failure("Not a valid date!")
         return self.success()
 

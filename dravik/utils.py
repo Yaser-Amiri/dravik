@@ -19,7 +19,7 @@ def get_app_state(app: App[object]) -> AppState:
 def mutate_app_state(app: App[object]) -> None:
     state = getattr(app.__class__, "state", None)
     assert state is not None
-    app.mutate_reactive(cast(reactive[AppState], state))
+    app.mutate_reactive(cast("reactive[AppState]", state))
 
 
 def get_app_services(app: App[object]) -> AppServices:

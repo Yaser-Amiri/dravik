@@ -66,7 +66,7 @@ class ChartsDepthInput(MaskedInput):
         try:
             word = e.value.strip()
             filter_value = int(word) if word else 1
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             filter_value = None
 
         state.charts_filters["depth"] = filter_value
@@ -88,7 +88,7 @@ class ChartsEtcThresholdInput(MaskedInput):
         try:
             word = e.value.strip()
             filter_value = int(word) if word else None
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             filter_value = None
 
         state.charts_filters["etc_threshold"] = filter_value
@@ -109,7 +109,7 @@ class ChartsFromDateInput(MaskedInput):
 
         try:
             filter_value = date(*[int(p) for p in e.value.strip().split("-") if p])
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             filter_value = None
 
         state.charts_filters["from_date"] = filter_value
@@ -130,7 +130,7 @@ class ChartsToDateInput(MaskedInput):
 
         try:
             filter_value = date(*[int(p) for p in e.value.strip().split("-") if p])
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             filter_value = None
 
         state.charts_filters["to_date"] = filter_value

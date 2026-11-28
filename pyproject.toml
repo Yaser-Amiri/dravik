@@ -7,11 +7,11 @@ authors = [
     { name = "Yaser Amiri", email = "yaser.amiri95@gmail.com" },
 ]
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14,<3.15"
 keywords = ["python", "cli", "hledger", "python3", "UV", "textual", "terminal", "tui", "accounting"]
 dependencies = [
-    "pydantic==2.11.7",
-    "textual==5.0.1",
+    "pydantic==2.14.4",
+    "textual==8.2.8",
     "textual-plotext==1.0.1",
 ]
 classifiers = [
@@ -20,7 +20,7 @@ classifiers = [
     "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Natural Language :: English",
     "Operating System :: POSIX :: Linux",
-    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3 :: Only",
     "Topic :: Office/Business :: Financial :: Accounting",
     "Topic :: Software Development :: Libraries :: Python Modules",
@@ -31,10 +31,10 @@ classifiers = [
 
 [dependency-groups]
 dev = [
-    "mypy>=1.15.0",
-    "pyright==1.1.393",
-    "ruff>=0.9.4",
-    "textual-dev>=1.7.0",
+    "mypy>=2.4.1",
+    "pyright==1.1.414",
+    "ruff>=0.17.6",
+    "textual-dev>=1.8.0",
 ]
 
 [project.scripts]
@@ -81,7 +81,7 @@ exclude = [
 [tool.ruff]
 line-length = 88
 indent-width = 4
-target-version = "py313"
+target-version = "py314"
 
 [tool.ruff.lint]
 select = [
@@ -127,6 +127,9 @@ select = [
   "YTT",
 ]
 ignore = [
+  "TC001",  # first-party imports only used for typing
+  "TC002",  # third-party imports only used for typing
+  "TC003",  # stdlib imports only used for typing
   "S603",
   "A001",
   "A002",

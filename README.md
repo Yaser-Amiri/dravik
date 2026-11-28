@@ -35,11 +35,11 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # Restart your terminal or run:
 source $HOME/.local/bin/env
 
-# Install python 3.13 if you don't have it already
-uv python install 3.13
+# Install python 3.14 if you don't have it already
+uv python install 3.14
 
 # Install Dravik
-uv tool install --python 3.13 dravik
+uv tool install --python 3.14 dravik
 ```
 Now you can start using Dravik with:
 ```bash
@@ -48,7 +48,7 @@ dravik       # Start Dravik
 ```
 
 ### **Alternative: Install via Pip**
-First make sure you have Python 3.13 and then install the package with your Python package manager (pip, etc)  
+First make sure you have Python 3.14 and then install the package with your Python package manager (pip, etc)  
 ```bash
 pip install dravik
 ```

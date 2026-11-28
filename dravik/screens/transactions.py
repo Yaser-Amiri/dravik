@@ -479,7 +479,7 @@ class TransactionFromDateSearch(TransactionBaseSearchInput, MaskedInput):
         try:
             from_date = date(*[int(p) for p in word.split("-") if p])
             return tx.date >= from_date
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             return True
 
 
@@ -498,7 +498,7 @@ class TransactionToDateSearch(TransactionBaseSearchInput, MaskedInput):
         try:
             to_date = date(*[int(p) for p in word.split("-") if p])
             return tx.date <= to_date
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             return True
 
 

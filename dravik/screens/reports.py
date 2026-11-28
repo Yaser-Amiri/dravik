@@ -47,7 +47,7 @@ class ReportsFromDateInput(MaskedInput):
 
         try:
             filter_value = date(*[int(p) for p in e.value.strip().split("-") if p])
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             filter_value = None
 
         state.reports_filters["from_date"] = filter_value
@@ -68,7 +68,7 @@ class ReportsToDateInput(MaskedInput):
 
         try:
             filter_value = date(*[int(p) for p in e.value.strip().split("-") if p])
-        except (TypeError, ValueError):
+        except TypeError, ValueError:
             filter_value = None
 
         state.reports_filters["to_date"] = filter_value
